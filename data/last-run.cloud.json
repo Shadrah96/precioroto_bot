@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-16T07:52:50.167Z",
+  "at": "2026-12-16T18:39:40.277Z",
   "checked": 63,
-  "ok": 48,
-  "alerts": 0,
+  "ok": 49,
+  "alerts": 1,
   "failures": {
     "http": 5,
-    "blocked": 10
+    "blocked": 9
   }
 }
